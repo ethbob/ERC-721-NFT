@@ -9,3 +9,4 @@ coverage/
 
 # Secrets — never commit keys or RPC URLs with API keys
 .env
+.idea/

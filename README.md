@@ -1,6 +1,6 @@
 # Bob Genesis — ERC-721 from scratch
 
-[![Tests](https://github.com/ethbob/erc721-from-scratch/actions/workflows/test.yml/badge.svg)](https://github.com/ethbob/erc721-from-scratch/actions/workflows/test.yml)
+[![Tests](https://github.com/ethbob/ERC-721-NFT/actions/workflows/test.yml/badge.svg)](https://github.com/ethbob/ERC-721-NFT/actions/workflows/test.yml)
 ![Solidity](https://img.shields.io/badge/Solidity-0.8.24-363636?logo=solidity)
 ![Foundry](https://img.shields.io/badge/Built%20with-Foundry-FFDB1C)
 
@@ -64,8 +64,8 @@ script/
 ```bash
 curl -L https://foundry.paradigm.xyz | bash && foundryup
 
-git clone --recursive https://github.com/ethbob/erc721-from-scratch.git
-cd erc721-from-scratch
+git clone --recursive https://github.com/ethbob/ERC-721-NFT.git
+cd ERC-721-NFT
 forge build
 forge test -vv
 forge coverage
